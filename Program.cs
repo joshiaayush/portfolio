@@ -34,7 +34,7 @@ app.UseRouting();
 
 app.MapRazorPages();
 
-// A tiny Minimal API endpoint: your resume as JSON at /api/resume
-app.MapGet("/api/resume", (Resume r) => r);
+// // A tiny Minimal API endpoint: your resume as JSON at /api/resume
+// app.MapGet("/api/resume", (Resume r) => r);
 
 app.Run();
