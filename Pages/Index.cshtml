@@ -1,0 +1,110 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = $"{Model.Resume.Name} | {Model.Resume.Title}";
+    var r = Model.Resume;
+}
+
+<section id="top" class="hero">
+    <div class="wrap">
+        <p class="eyebrow">@r.Tagline</p>
+        <h1>@r.Name</h1>
+        <p class="role">@r.Title</p>
+        <p class="lead">@r.Summary</p>
+        <div class="cta">
+            <a class="btn" href="/Aayush_Joshi_Resume.pdf" target="_blank" rel="noopener">View Resume (PDF)</a>
+            <a class="btn ghost" href="#contact">Get in touch</a>
+            <a class="btn ghost" href="@r.Contact.GitHub" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn ghost" href="@r.Contact.LinkedIn" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="wrap section">
+    <h2>About</h2>
+    <p>@r.Summary</p>
+    <p class="muted">Based in @r.Contact.Location</p>
+</section>
+
+<section id="experience" class="wrap section">
+    <h2>Experience</h2>
+    @foreach (var job in r.Experience)
+    {
+        <article class="card">
+            <div class="card-head">
+                <h3>@job.Title <span class="at">· @job.Company</span></h3>
+                <span class="period">@job.Period</span>
+            </div>
+            <ul>
+                @foreach (var h in job.Highlights)
+                {
+                    <li>@h</li>
+                }
+            </ul>
+        </article>
+    }
+</section>
+
+<section id="projects" class="wrap section">
+    <h2>Projects</h2>
+    <div class="grid">
+        @foreach (var p in r.Projects)
+        {
+            <article class="card">
+                <div class="card-head">
+                    <h3>@p.Name</h3>
+                    <span class="period">@p.Period</span>
+                </div>
+                <p>@p.Description</p>
+            </article>
+        }
+    </div>
+</section>
+
+<section id="skills" class="wrap section">
+    <h2>Skills</h2>
+    @foreach (var group in r.Skills)
+    {
+        <div class="skill-row">
+            <h4>@group.Category</h4>
+            <div class="chips">
+                @foreach (var item in group.Items)
+                {
+                    <span class="chip">@item</span>
+                }
+            </div>
+        </div>
+    }
+    <h4 class="cert-title">Certifications</h4>
+    <div class="chips">
+        @foreach (var c in r.Certifications)
+        {
+            <span class="chip">@c</span>
+        }
+    </div>
+</section>
+
+<section id="education" class="wrap section">
+    <h2>Education</h2>
+    @foreach (var e in r.Education)
+    {
+        <article class="card">
+            <div class="card-head">
+                <h3>@e.Degree</h3>
+                <span class="period">@e.Years</span>
+            </div>
+            <p>@e.Institution · @e.Grade</p>
+        </article>
+    }
+</section>
+
+<section id="contact" class="wrap section">
+    <h2>Contact</h2>
+    <p>Open to new opportunities. Available immediately.</p>
+    <ul class="contact">
+        <li>Email: <a href="mailto:@r.Contact.Email">@r.Contact.Email</a></li>
+        <li>LinkedIn: <a href="@r.Contact.LinkedIn" target="_blank" rel="noopener">@r.Contact.LinkedIn</a></li>
+        <li>GitHub: <a href="@r.Contact.GitHub" target="_blank" rel="noopener">@r.Contact.GitHub</a></li>
+        <li>Resume as JSON: <a href="/api/resume">/api/resume</a></li>
+    </ul>
+</section>

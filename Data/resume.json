@@ -1,0 +1,65 @@
+{
+  "name": "Aayush Joshi",
+  "title": "Software Developer",
+  "tagline": "C# | .NET | CAD/BIM Automation",
+  "summary": "Immediate joiner. Software engineer with nearly 3 years of experience in C#, .NET, CAD customization and BIM automation. Skilled in the Revit API, AutoCAD .NET API, REST API integration, plugin development, OOP, debugging and cross-platform CAD solutions. Experienced in Agile product development.",
+  "contact": {
+    "email": "joshi.aayush2001@gmail.com",
+    "linkedIn": "https://linkedin.com/in/aayush-joshi2001",
+    "gitHub": "https://github.com/joshiaayush",
+    "location": "Pune, India"
+  },
+  "experience": [
+    {
+      "title": "Programmer Analyst",
+      "company": "SrinSoft Technologies",
+      "period": "Mar 2026 – Nov 2026",
+      "highlights": [
+        "Worked on BIMDeX, a cross-platform interoperability product for CAD and BIM applications.",
+        "Contributed to importer functionality supporting model exchange across CAD and BIM platforms.",
+        "Investigated software defects and collaborated with product teams to improve application stability and engineering workflows."
+      ]
+    },
+    {
+      "title": "Member of Technical Staff",
+      "company": "CCTech Private Limited",
+      "period": "Jan 2024 – Feb 2026",
+      "highlights": [
+        "Developed software plugins using C#, .NET and the Revit API to automate BIM and engineering workflows.",
+        "Built automation tools for piping workflows, equipment placement and BOM generation, reducing manual effort by 60%.",
+        "Developed AutoCAD customization proof-of-concepts involving command integration, UI development and workflow automation.",
+        "Collaborated with international clients and cross-functional Agile teams on requirement analysis, feature development and technical troubleshooting."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "BIMDeX – CAD Interoperability Platform",
+      "period": "Mar 2026 – Nov 2026",
+      "description": "Worked on interoperability plugins for a platform supporting Revit, Inventor, AutoCAD, Plant3D and Tekla. Contributed to importer and exporter workflows using a common file format to facilitate model exchange between engineering applications."
+    },
+    {
+      "name": "Synera – Fusion Design Automation Integration",
+      "period": "Nov 2025 – Feb 2026",
+      "description": "Integrated Autodesk Fusion Design Automation APIs with Synera to automate parametric model modification and cloud-based CAD regeneration. Implemented parameter extraction, automated updates and API-driven execution workflows."
+    }
+  ],
+  "skills": [
+    { "category": "Programming Languages", "items": ["C#", "Java"] },
+    { "category": "Frameworks & Libraries", "items": [".NET Framework", "WPF", "WinForms", "REST APIs"] },
+    { "category": "Core Concepts", "items": ["Object-Oriented Programming", "Design Patterns", "Data Structures"] },
+    { "category": "CAD Technologies", "items": ["Revit API", "AutoCAD .NET API", "Autodesk Fusion Design Automation"] },
+    { "category": "CAD Applications", "items": ["Revit", "AutoCAD", "Inventor", "Fusion"] },
+    { "category": "Development Tools", "items": ["Git", "GitHub", "Visual Studio", "Autodesk SDKs", "Postman"] },
+    { "category": "Software Development", "items": ["Debugging", "API Integration", "Technical Documentation", "Agile/Scrum"] }
+  ],
+  "certifications": ["C# Programming (Udemy)", "Python Programming", "AWS Fundamentals"],
+  "education": [
+    {
+      "degree": "B.Tech in Information Technology",
+      "institution": "Dr. Babasaheb Ambedkar Technological University",
+      "years": "2019 – 2023",
+      "grade": "CGPA 8.07"
+    }
+  ]
+}
